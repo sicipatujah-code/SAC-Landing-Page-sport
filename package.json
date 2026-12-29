@@ -1,0 +1,19 @@
+{
+  "name": "sac-landing-page",
+  "version": "1.0.0",
+  "description": "Landing page Swim Academy Center Tasikmalaya",
+  "scripts": {
+    "build": "npm run build:css && node scripts/build.mjs",
+    "watch": "tailwindcss -i ./src/input.css -o ./css/style.css --watch",
+    "build:css": "tailwindcss -i ./src/input.css -o ./css/style.css --minify",
+    "build:static": "node scripts/build.mjs"
+  },
+  "devDependencies": {
+    "@tailwindcss/cli": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  },
+  "private": true,
+  "engines": {
+    "node": "24.x"
+  }
+}
